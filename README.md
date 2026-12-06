@@ -39,6 +39,14 @@ Repositório dedicado ao aprendizado dos fundamentos de programação e lógica 
 
 - [Repositório](https://github.com/Andrei-Facul/estudos-em-c)
 
+
+### Programação em Python
+
+Repositório dedicado para a evolução no python junto com projetos práticos.
+
+- [Repositório](https://github.com/Andrei-Facul/python-pratico)
+
+
 ## 🎯 Objetivos profissionais
 
 - Consolidar meus conhecimentos em programação.
