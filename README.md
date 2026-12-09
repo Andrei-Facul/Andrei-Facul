@@ -55,7 +55,7 @@ Repositório dedicado para a evolução no python junto com projetos práticos.
 - Construir uma carreira na área de tecnologia.
 
 ## 📫 Contato
-
+@andreialencar767@gmail.com
 Disponível para conexões, aprendizado e oportunidades profissionais.
 
 ---
