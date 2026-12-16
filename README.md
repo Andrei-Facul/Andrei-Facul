@@ -58,6 +58,8 @@ Repositório dedicado para a evolução no python junto com projetos práticos.
 @andreialencar767@gmail.com
 Disponível para conexões, aprendizado e oportunidades profissionais.
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/andrei-alencar-b332193b3/)
+
 ---
 
 *Conhecimento, prática e evolução contínua.*
